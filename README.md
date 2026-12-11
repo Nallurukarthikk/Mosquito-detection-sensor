@@ -1,2 +1,0 @@
-# Mosquito-detection-sensor
-Documentry 
